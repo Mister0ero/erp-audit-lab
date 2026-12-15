@@ -1,0 +1,30 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Local ERP and database artifacts
+odoo-data/
+db-data/
+*.dump
+*.sql.gz
+*.bak
+# Raw data and evidence (publish only sanitized copies)
+data/raw/
+evidence/raw/
+*.log
+~$*
