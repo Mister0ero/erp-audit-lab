@@ -1,3 +1,9 @@
+![ERP Audit Lab](assets/cyber-3d.svg)
+
+![Status](https://img.shields.io/badge/Status-Engagement_planning-21b883?style=for-the-badge) ![Scope](https://img.shields.io/badge/Scope-ITGC%20%7C%20ITAC-173d32?style=for-the-badge)
+
+[Company profile](docs/01-engagement/company-profile.md) · [Engagement letter](docs/01-engagement/engagement-letter.md) · [Evidence plan](docs/01-engagement/scope-and-evidence.md)
+
 # ERP Audit Lab — ITGC, ITAC & Data Analytics
 
 An independent academic simulation of an IT audit engagement for Atlas Distribution SARL, a fictional Moroccan distribution company using Odoo Community and PostgreSQL.
